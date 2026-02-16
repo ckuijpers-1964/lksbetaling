@@ -1,0 +1,17 @@
+{
+  "name": "lks-betaling",
+  "version": "1.0.0",
+  "description": "Betaling Limburgse Koorschool met Mollie iDEAL",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@mollie/api-client": "^3.0.0",
+    "express": "^4.18.2",
+    "dotenv": "^16.0.0"
+  },
+  "author": "Limburgse Koorschool",
+  "license": "MIT"
+}
